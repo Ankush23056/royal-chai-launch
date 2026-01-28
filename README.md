@@ -30,8 +30,8 @@ The page is fully responsive and optimized for desktop, tablet, and mobile devic
 
 ## 🚀 Links
 
-- **Live Site:** [Add deployed link here]  
-- **GitHub Repository:** [Add repo link here]
+- **Live Site:** https://royal-chai-launch.netlify.app/ 
+- **GitHub Repository:** https://github.com/Ankush23056/royal-chai-launch.git
 
 ## ▶️ Run Locally
 
