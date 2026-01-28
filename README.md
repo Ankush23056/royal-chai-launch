@@ -33,9 +33,5 @@ The page is fully responsive and optimized for desktop, tablet, and mobile devic
 - **Live Site:** https://royal-chai-launch.netlify.app/ 
 - **GitHub Repository:** https://github.com/Ankush23056/royal-chai-launch.git
 
-## ▶️ Run Locally
-
-Open `index.html` directly in a browser  
-
 Crafted with ♥ in India
 
